@@ -1,0 +1,55 @@
+DESKTOP AQUARIUM
+
+A little aquarium that lives on your desktop, behind your icons.
+Needs a 64-bit Windows 10 or Windows 11 PC. Nothing to install.
+
+
+STARTING
+1. Unzip the whole folder and put it where you want to keep it.
+   Do not run the game from inside the zip.
+2. Open DesktopAquarium.exe.
+3. If Windows says "Windows protected your PC", that is because the
+   game is home-made and not signed by a company. If you trust the
+   person who sent it to you, click "More info", then "Run anyway".
+4. Look at your desktop. Minimise your windows to see the tank.
+
+
+PLAYING
+- Collect coins: move the mouse over them. No clicking needed.
+- Feed your fish: hold Ctrl and click the water.
+- Open the shop: hold Ctrl and click Shop at the bottom.
+  Buy fish, upgrades and more aquariums there.
+- The bottom bar fades away after a while. Hold Ctrl over the tank or
+  move the mouse to the bottom to bring it back.
+- Without Ctrl, clicks go to your desktop as usual.
+
+Fish grow up, get old and die, and they stop dropping coins when they
+are hungry. They keep living while the game is closed. Missed coins are
+not all lost: the treasure chest saves 10% of them.
+
+Piranhas, Arapaimas and Sturgeon eat your smaller fish once they have
+grown past the baby stage.
+
+
+SETTINGS
+Click the fish icon near the clock (it may be behind the ^ arrow).
+There you can start the game with Windows, choose what each monitor
+shows, make it smoother or lighter, or quit.
+Brightness is in the shop, on the Aquariums tab.
+
+
+YOUR SAVE
+Your game is saved in this folder as aquarium-save.txt. Copy the whole
+folder to move your game to another PC.
+To start over, quit the game and delete aquarium-save.txt and
+aquarium-save.txt.bak.
+
+
+REMOVING IT
+Turn off "Start with Windows" if you used it, quit the game, then
+delete the folder.
+
+
+NOTHING SHOWS UP?
+Pick "Play in a normal window" from the fish icon's menu, and send
+aquarium-log.txt from this folder to the person who gave you the game.

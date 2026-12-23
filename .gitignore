@@ -1,0 +1,11 @@
+# built files
+*.exe
+*.res
+*.o
+/test
+/test-old
+*.xlsx
+*.zip
+# the player's own game
+aquarium-save.txt*
+aquarium-log.txt
